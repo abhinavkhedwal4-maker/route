@@ -1,101 +1,44 @@
-🛡️ SafeRoute
-Real-Time Safe Navigation for Women
+<div align="center">
 
-Routes designed for safety, not just speed.
+# 🛡️ SafeRoute
+### Real-Time Safe Navigation for Women
+**Routes designed for safety, not just speed.**
 
-📌 Problem Statement
+[![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+[![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)](https://expressjs.com/)
+[![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=Leaflet&logoColor=white)](https://leafletjs.com/)
+[![OpenStreetMap](https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=for-the-badge&logo=OpenStreetMap&logoColor=white)](https://www.openstreetmap.org/)
 
-Traditional navigation apps such as Google Maps and Apple Maps focus primarily on finding the fastest or shortest route. However, safety is often a bigger concern than speed, especially for women traveling alone during late hours.
+[Live Demo](#) · [Report Bug](https://github.com/abhinavkhedwal4-maker/saferoute/issues) · [Request Feature](https://github.com/abhinavkhedwal4-maker/saferoute/issues)
 
-Factors such as poor street lighting, isolated roads, lack of public activity, and high-risk areas can significantly affect personal safety. Existing navigation solutions rarely consider these factors while suggesting routes.
+</div>
 
-💡 Solution
+---
 
-SafeRoute is a smart navigation platform that prioritizes personal safety alongside route efficiency.
+## 📌 Overview
 
-The application analyzes available routes and recommends paths based on safety-related factors, helping users make informed travel decisions.
+Traditional navigation apps like Google Maps and Apple Maps optimize almost exclusively for the shortest distance or fastest travel time. For women traveling alone—especially late at night—the fastest route isn't always the safest. Poor street lighting, isolated stretches, low foot traffic, and high-risk zones all impact personal security.
 
-Key Features
+**SafeRoute** bridges that gap by evaluating multiple path options against environmental and contextual safety parameters, empowering users to make informed travel decisions with confidence.
 
-✅ Enter a starting location and destination
+---
 
-✅ Choose travel time (Day / Night)
+## ✨ Key Features
 
-✅ View safety-scored routes on an interactive map
+- **Time-Aware Routing:** Toggle between **Day** and **Night** travel modes to dynamically adjust route safety scoring.
+- **Safety-Scored Interactive Maps:** Visualize multiple candidate routes color-coded by calculated safety scores via Leaflet.js.
+- **Environmental Risk Analysis:** Evaluates routes based on lighting conditions, public activity density, and road isolation.
+- **Area-Specific Safety Alerts:** Receive contextual warnings and risk notifications tailored to specific neighborhoods or stretches along your path.
+- **Pre-Journey Safety Tips:** Actionable, practical safety recommendations surfaced before you begin your trip.
 
-✅ Identify safer paths based on environmental factors
+---
 
-✅ Receive area-specific safety alerts and warnings
+## ⚙️ How It Works
 
-✅ Access practical safety tips before beginning the journey
-
-🚀 How It Works
-User enters the source and destination.
-User selects the expected travel time.
-SafeRoute fetches route information using OpenStreetMap and OSRM.
-Routes are evaluated using predefined safety parameters.
-The safest available route is displayed on the map.
-Relevant safety recommendations and risk notifications are shown.
-🛠️ Tech Stack
-Frontend
-HTML5
-CSS3
-JavaScript
-Leaflet.js
-Backend
-Node.js
-Express.js
-Mapping & Routing
-OpenStreetMap (OSM)
-OSRM Routing API
-Geocoding
-Nominatim API
-📂 Project Structure
-Plain Text
-saferoute/
-│
-├── public/
-│ ├── css/
-│ ├── js/
-│ └── assets/
-│
-├── server.js
-├── package.json
-└── README.md
-⚙️ Installation & Setup
-Clone the Repository
-Shell
-git clone https://github.com/abhinavkhedwal4-maker/saferoute.git
-cd saferoute
-Install Dependencies
-Shell
-npm install
-Run the Application
-Shell
-node server.js
-Open in Browser
-Plain Text
-http://localhost:3000
-🎯 Use Cases
-Late-night travel assistance
-College students commuting after evening classes
-Solo travelers exploring unfamiliar areas
-Safety-aware route planning in urban environments
-🌟 Future Enhancements
-Real-time crime data integration
-Live emergency assistance button
-Community-based safety ratings
-CCTV and streetlight density analysis
-AI-powered risk prediction
-SOS alerts to trusted contacts
-🌐 Live Demo
-
-🔗 Demo: (Add deployed application link here)
-
-👥 Team
-Code OPS
-Abhinav Khedwal
-Nishi Agarwal
-❤️ Vision
-
-SafeRoute aims to make navigation smarter by helping users choose routes that prioritize security, confidence, and peace of mind, ensuring that getting home safely matters just as much as getting there quickly.
+```mermaid
+graph LR
+    A[Enter Source & Destination] --> B[Select Travel Time: Day/Night]
+    B --> C[Geocode via Nominatim API]
+    C --> D[Fetch Routes via OSRM & OSM]
+    D --> E[Evaluate Safety Parameters]
+    E --> F[Display Safest Route & Alerts]
